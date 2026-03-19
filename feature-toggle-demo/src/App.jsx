@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import FeatureToggle from './FeatureToggle.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,9 +18,14 @@ function App() {
         </div>
         <div>
           <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
+          
+
+          
+            <h2>Features</h2>
+            <FeatureToggle isEnabled={true} featureName="Dark Mode" />
+            <FeatureToggle isEnabled={false} featureName="Two-Factor Auth" />
+            <FeatureToggle isEnabled={true} featureName="Accessibility Tools" />
+          
         </div>
         <button
           className="counter"
