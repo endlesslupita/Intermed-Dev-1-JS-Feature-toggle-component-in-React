@@ -1,4 +1,50 @@
-# Intermed-Dev-1-JS-Feature-toggle-component-in-React
+# Feature Toggle Component in React
+
+A React app built with Vite that demonstrates conditional rendering using a reusable `FeatureToggle` component. The component accepts `isEnabled` (boolean) and `featureName` (string) props and renders either the feature name or a disabled message based on the prop value.
+
+## How to Run
+
+```bash
+cd feature-toggle-demo
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+## How to Run Tests
+
+```bash
+cd feature-toggle-demo
+npm test
+```
+
+---
+
+## Video Demo Reference
+
+**Show the app running:**
+- Open the browser at `localhost:5173`
+- Point out the Features section showing "Dark Mode" and "Accessibility Tools" enabled, "Two-Factor Auth" disabled
+
+**Explain the component:**
+- `FeatureToggle` takes two props: `isEnabled` and `featureName`
+- If `isEnabled` is truthy, it renders the feature name
+- If falsy, it renders "Feature [name] is disabled"
+
+**Normal test cases (run `npm test`):**
+- "Dark Mode" renders when `isEnabled={true}`
+- "Accessibility Tools" renders when `isEnabled={true}`
+- "Two-Factor Auth" shows disabled message when `isEnabled={false}`
+
+**Edge case tests:**
+- `isEnabled={0}` → disabled (0 is falsy)
+- `isEnabled={null}` → disabled (null is falsy)
+- `isEnabled={undefined}` → disabled (undefined is falsy)
+
+---
+
+## Assignment Instructions
 
 ## Overview
 
